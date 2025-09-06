@@ -1,0 +1,12 @@
+Nombres: Alvaro
+Apellidos: Montero
+Edad: 20anios
+Estatura: 1.78
+Telefonos :9613528735
+
+Nombres: Andrik
+Apellidos: Galindo
+Edad: 20anios
+Estatura: 1.77
+Telefonos :961 229 2049
+
