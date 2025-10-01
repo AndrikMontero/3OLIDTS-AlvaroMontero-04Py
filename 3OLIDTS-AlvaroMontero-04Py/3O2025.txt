@@ -1,0 +1,14 @@
+Nombres: Andrik
+Apellidos: Montero
+Edad: 20 anios
+Estatura: 178
+Telefono: 9613528735
+Genero: Hombre
+
+Nombres: Andrik
+Apellidos: Galindo
+Edad: 21 anios
+Estatura: 176
+Telefono: 9612292055
+Genero: Hombre
+
