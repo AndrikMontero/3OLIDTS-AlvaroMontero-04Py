@@ -1,5 +1,6 @@
 import tkinter as tk
 from tkinter import messagebox
+
 ### Definicion de funciones
 def limpiar_campos():
     tbNombre.delete(0, tk.END)
@@ -8,8 +9,10 @@ def limpiar_campos():
     tbEstatura.delete(0,tk.END)
     tbTelefono.delete(0,tk.END)
     var_genero.set(0)
+
 def borrar_fun():
     limpiar_campos()
+
 def guardar_valores():
     #Obtener valores desde los entrys
     nombres= tbNombre.get()
