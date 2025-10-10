@@ -12,3 +12,45 @@ Estatura: 176
 Telefono: 9612292055
 Genero: Hombre
 
+Nombres: Andrik
+Apellidos: Montero
+Edad: 22 anios
+Estatura: 180
+Telefono: 9613528736
+Genero: Hombre
+
+Nombres: Alvaro
+Apellidos: Galindo
+Edad: 21 anios
+Estatura: 176
+Telefono: 9613528737
+Genero: Hombre
+
+Nombres: Alvaro
+Apellidos: Montero
+Edad: 17 anios
+Estatura: 175
+Telefono: 9615898745
+Genero: Hombre
+
+Nombres: Andrik
+Apellidos: Galindo
+Edad: 20 anios
+Estatura: 165
+Telefono: 9615557885
+Genero: Hombre
+
+Nombres: Alejandro
+Apellidos: Anzueto
+Edad: 30 anios
+Estatura: 175
+Telefono: 9612292036
+Genero: Hombre
+
+Nombres: Sergio
+Apellidos: Solis
+Edad: 26 anios
+Estatura: 180
+Telefono: 9615808935
+Genero: Hombre
+

@@ -1,6 +1,29 @@
 import tkinter as tk
 from tkinter import messagebox
+import mysql.connector
 import re
+
+def insertarRegistro(nombre, apellidos, telefono, estatura, edad, genero):
+    try:
+        conexion = mysql.connector.Connect(
+            host="localhost",
+            user="root",
+            password="root",
+            database="usuario",
+            port="3306"          
+            )
+
+        cursor = conexion.cursor()
+        stringQuery = "INSERT INTO Registro (Nombre, Apellidos, Telefono, Estatura, Edad, Genero) VALUES (%s,%s,%s,%s,%s,%s)"
+        valores = nombre, apellidos, telefono, estatura, edad, genero
+        cursor.execute(stringQuery,valores)
+        conexion.commit()
+        cursor.close()
+        conexion.close()
+        messagebox.showinfo("Insercion correcta","Datos insertados correctamente en la base de datos")
+
+    except mysql.connector.Error as err:
+        messagebox.showerror("Error en la conexion de la base de datos",f"Error al insertar datos: (err)")
 
 def limpiar_campos():
     tbNombre.delete(0,tk.END)
@@ -34,6 +57,7 @@ def guardar_valores():
 
         with open ("3O2025.txt","a") as archivo:
             archivo.write(datos + "\n\n")
+            insertarRegistro(nombres, apellidos, telefono, estatura, edad, genero)
 
         messagebox.showinfo ("Informacion", "Datos guardados con exito: \n\n" + datos)
 
@@ -47,6 +71,7 @@ def es_entero_valido(valor):
         int(valor)
         return True
     except ValueError:
+        messagebox.showerror("Error edad", "Valor de edad equivocado")
         return False
 
 def es_decimal_valido(valor):
@@ -60,7 +85,7 @@ def es_entero_valido_de_10_digitos(valor):
     return valor.isdigit() and len(valor) == 10
 
 def es_texto_valido(valor):
-    return bool(re.match("^[a-zA-Z\s]+$", valor))
+    return bool(re.match("^[a-zA-Z\\s]+$", valor))
 
 ventana = tk.Tk()
 ventana.geometry("520x500")
